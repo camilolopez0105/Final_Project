@@ -1,0 +1,20 @@
+{
+  "python.analysis.stubPath": "c:\\Users\\camil\\OneDrive\\Escritorio\\final_project\\data\\.stubs\\pyspark34",
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingModuleSource": "none"
+  },
+  "synapse.workspaceFilter": {
+    "workspaceIds": [
+      "e654b5a0-ccb3-4278-8e39-da40f4ff57de"
+    ]
+  },
+  "chat.agentSkillsLocations": {
+    ".agents/skills": true,
+    ".github/skills": true,
+    ".claude/skills": true,
+    "~/.agents/skills": true,
+    "~/.copilot/skills": true,
+    "~/.claude/skills": true,
+    "~/.vscode/extensions/synapsevscode.synapse-1.25.0/copilot/skills": true
+  }
+}
