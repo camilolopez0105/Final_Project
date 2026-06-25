@@ -6,7 +6,7 @@ Análisis integral de rotación de personal (attrition) utilizando **Power BI**,
 
 | Herramienta       | Propósito                                    |
 | ----------------- | -------------------------------------------- |
-| **Power BI**      | Dashboard interactivo con 5 páginas y KPIs   |
+| **Power BI**      | Dashboard interactivo con 3 páginas y KPIs   |
 | **Python**        | Limpieza, EDA y generación de presentación   |
 | **Synapse Spark** | Modelado predictivo (RF, KNN, XGBoost)       |
 | **MLflow**        | Tracking de experimentos y autologging       |
